@@ -1,0 +1,92 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+
+# Build artifacts
+build/
+dist/
+site/
+.eggs/
+*.egg
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+
+# Type checker / lint cache
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pyre/
+
+# IDE and editor
+.vscode/
+.idea/
+.claude/
+*.swp
+*.swo
+*~
+
+# Environment files
+.env
+.env.local
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Local runtime / app data
+.water-reminder/
+*.db
+*.sqlite
+*.sqlite3
+*.pid
+*.tmp
+*.temp
+
+# Uploaded or temporary media
+uploads/
+tmp_media/
+media/tmp/
+*.mp4
+*.mov
+*.avi
+*.webm
+*.gif
+*.png
+*.jpg
+*.jpeg
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Packaging tools
+poetry.lock
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+.python-version
