@@ -6,7 +6,7 @@ from water_reminder_cli.utils import ACTION_CONFIRMED, ACTION_IGNORED, ACTION_SN
 
 def test_generate_water_art_contains_water_keyword(monkeypatch):
     monkeypatch.setattr(
-        "water_reminder_cli.notifier.pyfiglet.figlet_format",
+        "pyfiglet.figlet_format",
         lambda *args, **kwargs: "WATER",
     )
     notifier = Notifier()
